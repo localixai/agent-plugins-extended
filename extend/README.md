@@ -46,6 +46,10 @@ bun run corpus     # after a schema change: conformance/CORPUS.md
 
 Every script is in [`tools/README.md`](tools/README.md).
 
+## Support
+
+Agent Plugins Extended is free and made by a small lab without investors. If it saves you time, you can [buy us a coffee](https://buymeacoffee.com/localix).
+
 ## Licence
 
 As the core: the specification text is CC BY 4.0, schemas and tools Apache 2.0
