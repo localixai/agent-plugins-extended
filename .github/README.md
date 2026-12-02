@@ -1,4 +1,30 @@
-# Agent Plugins Extended
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../extend/assets/logo.svg">
+    <img src="../extend/assets/logo-light.svg" width="72" height="72" alt="Agent Plugins Extended">
+  </picture>
+</p>
+
+<h1 align="center">Agent Plugins Extended</h1>
+
+<p align="center">
+  <strong>The Agent Plugins specification, grown to the whole Claude Code plugin contract</strong>
+</p>
+
+<p align="center">
+  <a href="../LICENSE.md"><img src="https://img.shields.io/badge/license-CC%20BY%204.0%20%C2%B7%20Apache%202.0-black" alt="CC BY 4.0 and Apache 2.0 licenses"></a>
+  <img src="https://img.shields.io/badge/Claude%20Code-2.1.330-black" alt="Claude Code 2.1.330">
+  <a href="https://buymeacoffee.com/localix"><img src="https://img.shields.io/badge/Buy%20us%20a%20coffee-black?logo=buymeacoffee&logoColor=white" alt="Buy us a coffee"></a>
+</p>
+
+<p align="center">
+  <a href="../extend/spec/1.1.0/README.md">Specification</a> ·
+  <a href="../extend/schemas/1.1.0/claude-code/README.md">Schemas</a> ·
+  <a href="../extend/conformance/README.md">Conformance</a> ·
+  <a href="#quick-start">Quick start</a> ·
+  <a href="../extend/CHANGELOG.md">Changelog</a>
+</p>
+
 
 The [Agent Plugins Specification](../README.md) grown to the whole plugin contract of Claude Code
 2.1.330. A client that implements it runs every Agent Plugins package as the core specification
@@ -245,7 +271,17 @@ Changes are listed in [`extend/CHANGELOG.md`](../extend/CHANGELOG.md).
 [`@localix-ai/agent-plugins`](https://github.com/localixai/agent-plugins) runs Claude Code plugins
 in any agent through ports its host implements, and is moving onto this specification.
 
-## Licence
+## Support
+
+Agent Plugins Extended is free and made by a small lab without investors. If it saves you time,
+you can [buy us a coffee](https://buymeacoffee.com/localix).
+
+## Contributing
+
+Start with [CONTRIBUTING.md](../extend/CONTRIBUTING.md) and [AGENTS.md](../extend/AGENTS.md): the
+rules every change follows.
+
+## License
 
 As the core: the specification text and documentation are CC BY 4.0, the schemas and tools Apache
 2.0 ([LICENSE.md](../LICENSE.md)). Agent Plugins Extended is derived from the Agent Plugins

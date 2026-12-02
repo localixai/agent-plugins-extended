@@ -1,0 +1,50 @@
+# An error report as a form: the version of the text, where it is and what shows it are asked for
+# up front, so a report can be checked without a round of questions.
+name: Error in the specification, a schema or a report
+description: "Agent Plugins Extended says something wrong, unclear or inconsistent, or a schema judges a plugin wrongly."
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting it. A problem in the Agent Plugins core (the root `spec/` and
+        `schemas/`) belongs to the upstream project; this repository's own text is under `extend/`.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: "The specification version you read (the folder name under `extend/spec/`, and the Claude Code release in the header)."
+      placeholder: "1.1.0+claude-code.2.1.330"
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: The chapter and section, the schema file, or the report line.
+      placeholder: "extend/spec/1.1.0/05-agents.md, section 5.2"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to see it
+      description: The plugin files, the command run against Claude Code, or the passage that shows the problem, from the start.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected, and what the text says
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      description: "What Claude Code printed, or the error from `bun run check` in `extend/tools`, with the Claude Code version it came from."
+      render: text

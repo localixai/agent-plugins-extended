@@ -1,0 +1,10 @@
+# The issue chooser: no blank issues, so every report arrives with what it takes to answer it; a
+# security report goes privately instead.
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/localixai/agent-plugins-extended/security/advisories/new
+    about: Privately, never in a public issue (SECURITY.md).
+  - name: Read the specification
+    url: https://github.com/localixai/agent-plugins-extended/blob/main/extend/README.md
+    about: What it covers, how it relates to the core, and where things stand.

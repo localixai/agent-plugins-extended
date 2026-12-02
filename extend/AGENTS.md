@@ -14,8 +14,10 @@ This repository is a fork of `agentplugins/agent-plugins-spec` (remote `upstream
 The owner merges it in from time to time (`extend/tools/sync`); that merge must never conflict.
 
 - **U1** Never change a file upstream owns. Everything of ours lives in `extend/`; the only files
-  of ours outside it are the root `CLAUDE.md` and `.github/README.md` (the GitHub front page, shown
-  before upstream's root `README.md`), neither of which upstream has. Gate: `check:upstream`.
+  of ours outside it are the root `CLAUDE.md`, `.github/README.md` (the GitHub front page, shown
+  before upstream's root `README.md`) and the lab's project files (`CHANGELOG.md`, `SECURITY.md`,
+  `SUPPORT.md`, `CODE_OF_CONDUCT.md`, `.github`'s issue forms, PR template and `CODEOWNERS`,
+  `assets/social-card.html`), none of which upstream has. Gate: `check:upstream`.
 - **U2** Refer to upstream text by version and section (`core §7.3.3`); never copy it into
   `extend/`. When upstream changes a section we build on, the sync report lists it and the chapter
   that cites it is re-read.

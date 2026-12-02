@@ -8,7 +8,15 @@
  */
 import { ROOT } from './paths.ts'
 
-const OURS = [/^extend\//, /^CLAUDE\.md$/, /^\.github\/README\.md$/]
+// The lab's project files at the root (the kit: CHANGELOG.md, SECURITY.md, SUPPORT.md,
+// CODE_OF_CONDUCT.md, .github's forms and owners, the social card), none of which upstream has.
+const OURS = [
+  /^extend\//,
+  /^CLAUDE\.md$/,
+  /^\.github\/(README\.md|CODEOWNERS|pull_request_template\.md|ISSUE_TEMPLATE\/[^/]+)$/,
+  /^(CHANGELOG|SECURITY|SUPPORT|CODE_OF_CONDUCT)\.md$/,
+  /^assets\/social-card\.html$/,
+]
 
 function git(...args: string[]): string {
   const run = Bun.spawnSync(['git', '-C', ROOT, ...args])
@@ -29,4 +37,4 @@ if (theirs.length > 0) {
   console.error('Move the change under extend/, or record a judgment (U3).')
   process.exit(1)
 }
-console.log(`U1 ok: only extend/, CLAUDE.md and .github/README.md differ from upstream ${base.slice(0, 7)}`)
+console.log(`U1 ok: only extend/ and our root files differ from upstream ${base.slice(0, 7)}`)

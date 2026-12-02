@@ -1,4 +1,33 @@
-# extend/
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo.svg">
+    <img src="assets/logo-light.svg" width="72" height="72" alt="Agent Plugins Extended">
+  </picture>
+</p>
+
+<h1 align="center">Agent Plugins Extended</h1>
+
+<p align="center">
+  <strong>The Agent Plugins specification, grown to the whole Claude Code plugin contract</strong>
+</p>
+
+<p align="center">
+  A specification for Claude Code 2.1.330 with JSON Schemas for the plugin files, a conformance
+  ledger and the tools that check them.
+</p>
+
+<p align="center">
+  <a href="../LICENSE.md"><img src="https://img.shields.io/badge/license-CC%20BY%204.0%20%C2%B7%20Apache%202.0-black" alt="CC BY 4.0 and Apache 2.0 licenses"></a>
+  <a href="https://buymeacoffee.com/localix"><img src="https://img.shields.io/badge/Buy%20us%20a%20coffee-black?logo=buymeacoffee&logoColor=white" alt="Buy us a coffee"></a>
+</p>
+
+<p align="center">
+  <a href="spec/1.1.0/README.md">Specification</a> ·
+  <a href="schemas/1.1.0/claude-code/README.md">Schemas</a> ·
+  <a href="conformance/README.md">Conformance</a> ·
+  <a href="tools/README.md">Tools</a> ·
+  <a href="CHANGELOG.md">Changelog</a>
+</p>
 
 Everything of Agent Plugins Extended lives in this folder: the [Agent Plugins Specification](../README.md)
 grown to the whole Claude Code 2.1.330 plugin contract. What it is, who it is for and how
@@ -50,7 +79,11 @@ Every script is in [`tools/README.md`](tools/README.md).
 
 Agent Plugins Extended is free and made by a small lab without investors. If it saves you time, you can [buy us a coffee](https://buymeacoffee.com/localix).
 
-## Licence
+## Contributing
+
+Start with [CONTRIBUTING.md](CONTRIBUTING.md) and [AGENTS.md](AGENTS.md): the rules every change follows.
+
+## License
 
 As the core: the specification text is CC BY 4.0, schemas and tools Apache 2.0
 ([LICENSE.md](../LICENSE.md)). It is derived from the Agent Plugins Specification and extends it.
